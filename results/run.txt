@@ -1,0 +1,10 @@
+10 {'population': 4330191, 'far': 600428, 'missed': 41988, 'reverse': 26359, 'missed_blocks': 1622, 'conflict': 10387, 'tiger': 22608734.068894517, 'osm': 22975078.979372777}
+15 {'population': 4330191, 'far': 317182, 'missed': 20968, 'reverse': 17589, 'missed_blocks': 922, 'conflict': 9947, 'tiger': 22608734.068894517, 'osm': 22975078.979372777, 'hh': 4225268, 'hhmiss': 20487, 'short': 4247144, 'shortmiss': 15737}
+20 {'population': 4330191, 'far': 179637, 'missed': 18249, 'reverse': 6272, 'missed_blocks': 834, 'conflict': 5346, 'tiger': 22608734.068894517, 'osm': 22975078.979372777}
+30 {'population': 4330191, 'far': 63494, 'missed': 8416, 'reverse': 11754, 'missed_blocks': 320, 'conflict': 26604, 'tiger': 22608734.068894517, 'osm': 22975078.979372777}
+Oakdale [['11111111', 'Both', 2666, 107, 0, 1582, 67, 0], ['11111110', 'Hospital only', 2666, 107, 0, 1582, 67, 0], ['11111101', 'West H Street only', 2666, 107, 0, 1582, 67, 0], ['11111100', 'Neither', 2849, 114, 0, 1707, 72, 0]]
+Residents at or above 15 miles, across 256 lists: [2666, 2738, 2849, 2921]
+Passed all 1,024 comparisons of 18 measures each. Both distances fell at least one mile for 5592 residents.
+Omit 635 on both scales: {'population': 4330191, 'far': 351449, 'missed': 19863, 'reverse': 17557, 'missed_blocks': 855, 'conflict': 9919}
+Checked the four possible 15-mile totals across 256 lists.
+All checks passed. Frozen-distance analysis only.

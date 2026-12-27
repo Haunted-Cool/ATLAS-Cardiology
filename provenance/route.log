@@ -1,0 +1,19 @@
+vertices, links, core, eligible 6247367 12337444 5974161 5771322
+Phelps hypothetical connector miles 0.008689178822326287
+listing connectors count    475.000000
+mean       0.008079
+std        0.007230
+min        0.000269
+25%        0.004025
+50%        0.005918
+75%        0.010160
+max        0.078275
+Name: osm_snap, dtype: float64        key  osm_snap
+2652  1398  0.078275
+5964   112  0.058903
+4957   683  0.043931
+3220   854  0.037577
+8 forward distance + destination checks passed
+alternative by key checked against direct omission
+second NPI distances done
+routing complete

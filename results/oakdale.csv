@@ -1,0 +1,5 @@
+scenario,sites,residents,blocks,centers,linden_residents,linden_blocks,linden_centers
+11111111,Both,2666,107,0,1582,67,0
+11111110,Hospital only,2666,107,0,1582,67,0
+11111101,West H Street only,2666,107,0,1582,67,0
+11111100,Neither,2849,114,0,1707,72,0

@@ -1,0 +1,3 @@
+https://publish.data.ca.gov/dataset/72b28c84-ceac-4886-9f71-d422470d2223/resource/c4e277e0-cf23-4a8f-b07e-c8544c5d3d2b/download/calenviroscreen50_070126.csv
+https://www2.census.gov/geo/docs/reference/cenpop2020/tract/CenPop2020_Mean_TR06.txt
+https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_06_tract_500k.zip
